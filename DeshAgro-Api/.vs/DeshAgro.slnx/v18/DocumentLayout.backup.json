@@ -1,0 +1,176 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\23-12-26\\DeshAgro-Api-net10-fixed\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2E3DC37-CEB9-AFBC-88A3-44D0B71F0309}|DeshAgro.Api\\DeshAgro.Api.csproj|d:\\23-12-26\\deshagro-api-net10-fixed\\deshagro.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2E3DC37-CEB9-AFBC-88A3-44D0B71F0309}|DeshAgro.Api\\DeshAgro.Api.csproj|solutionrelative:deshagro.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2E3DC37-CEB9-AFBC-88A3-44D0B71F0309}|DeshAgro.Api\\DeshAgro.Api.csproj|d:\\23-12-26\\deshagro-api-net10-fixed\\deshagro.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2E3DC37-CEB9-AFBC-88A3-44D0B71F0309}|DeshAgro.Api\\DeshAgro.Api.csproj|solutionrelative:deshagro.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2E3DC37-CEB9-AFBC-88A3-44D0B71F0309}|DeshAgro.Api\\DeshAgro.Api.csproj|d:\\23-12-26\\deshagro-api-net10-fixed\\deshagro.api\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2E3DC37-CEB9-AFBC-88A3-44D0B71F0309}|DeshAgro.Api\\DeshAgro.Api.csproj|solutionrelative:deshagro.api\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2E3DC37-CEB9-AFBC-88A3-44D0B71F0309}|DeshAgro.Api\\DeshAgro.Api.csproj|d:\\23-12-26\\deshagro-api-net10-fixed\\deshagro.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2E3DC37-CEB9-AFBC-88A3-44D0B71F0309}|DeshAgro.Api\\DeshAgro.Api.csproj|solutionrelative:deshagro.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2E3DC37-CEB9-AFBC-88A3-44D0B71F0309}|DeshAgro.Api\\DeshAgro.Api.csproj|d:\\23-12-26\\deshagro-api-net10-fixed\\deshagro.api\\dtos\\orderdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2E3DC37-CEB9-AFBC-88A3-44D0B71F0309}|DeshAgro.Api\\DeshAgro.Api.csproj|solutionrelative:deshagro.api\\dtos\\orderdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2E3DC37-CEB9-AFBC-88A3-44D0B71F0309}|DeshAgro.Api\\DeshAgro.Api.csproj|d:\\23-12-26\\deshagro-api-net10-fixed\\deshagro.api\\models\\orderentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2E3DC37-CEB9-AFBC-88A3-44D0B71F0309}|DeshAgro.Api\\DeshAgro.Api.csproj|solutionrelative:deshagro.api\\models\\orderentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2E3DC37-CEB9-AFBC-88A3-44D0B71F0309}|DeshAgro.Api\\DeshAgro.Api.csproj|d:\\23-12-26\\deshagro-api-net10-fixed\\deshagro.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B2E3DC37-CEB9-AFBC-88A3-44D0B71F0309}|DeshAgro.Api\\DeshAgro.Api.csproj|solutionrelative:deshagro.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2E3DC37-CEB9-AFBC-88A3-44D0B71F0309}|DeshAgro.Api\\DeshAgro.Api.csproj|d:\\23-12-26\\deshagro-api-net10-fixed\\deshagro.api\\deshagro.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B2E3DC37-CEB9-AFBC-88A3-44D0B71F0309}|DeshAgro.Api\\DeshAgro.Api.csproj|solutionrelative:deshagro.api\\deshagro.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\23-12-26\\DeshAgro-Api-net10-fixed\\DeshAgro.Api\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "DeshAgro.Api\\Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\23-12-26\\DeshAgro-Api-net10-fixed\\DeshAgro.Api\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "DeshAgro.Api\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T06:10:03.493Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "D:\\23-12-26\\DeshAgro-Api-net10-fixed\\DeshAgro.Api\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "DeshAgro.Api\\Data\\DbInitializer.cs",
+              "ToolTip": "D:\\23-12-26\\DeshAgro-Api-net10-fixed\\DeshAgro.Api\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "DeshAgro.Api\\Data\\DbInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T06:09:28.123Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\23-12-26\\DeshAgro-Api-net10-fixed\\DeshAgro.Api\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DeshAgro.Api\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\23-12-26\\DeshAgro-Api-net10-fixed\\DeshAgro.Api\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "DeshAgro.Api\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T06:09:19.004Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderDtos.cs",
+              "DocumentMoniker": "D:\\23-12-26\\DeshAgro-Api-net10-fixed\\DeshAgro.Api\\DTOs\\OrderDtos.cs",
+              "RelativeDocumentMoniker": "DeshAgro.Api\\DTOs\\OrderDtos.cs",
+              "ToolTip": "D:\\23-12-26\\DeshAgro-Api-net10-fixed\\DeshAgro.Api\\DTOs\\OrderDtos.cs",
+              "RelativeToolTip": "DeshAgro.Api\\DTOs\\OrderDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T06:09:11.016Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\23-12-26\\DeshAgro-Api-net10-fixed\\DeshAgro.Api\\Program.cs",
+              "RelativeDocumentMoniker": "DeshAgro.Api\\Program.cs",
+              "ToolTip": "D:\\23-12-26\\DeshAgro-Api-net10-fixed\\DeshAgro.Api\\Program.cs",
+              "RelativeToolTip": "DeshAgro.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T06:07:58.51Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderEntities.cs",
+              "DocumentMoniker": "D:\\23-12-26\\DeshAgro-Api-net10-fixed\\DeshAgro.Api\\Models\\OrderEntities.cs",
+              "RelativeDocumentMoniker": "DeshAgro.Api\\Models\\OrderEntities.cs",
+              "ToolTip": "D:\\23-12-26\\DeshAgro-Api-net10-fixed\\DeshAgro.Api\\Models\\OrderEntities.cs",
+              "RelativeToolTip": "DeshAgro.Api\\Models\\OrderEntities.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA0wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T06:09:03.923Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\23-12-26\\DeshAgro-Api-net10-fixed\\DeshAgro.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "DeshAgro.Api\\appsettings.json",
+              "ToolTip": "D:\\23-12-26\\DeshAgro-Api-net10-fixed\\DeshAgro.Api\\appsettings.json*",
+              "RelativeToolTip": "DeshAgro.Api\\appsettings.json*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-23T06:08:28.349Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DeshAgro.Api",
+              "DocumentMoniker": "D:\\23-12-26\\DeshAgro-Api-net10-fixed\\DeshAgro.Api\\DeshAgro.Api.csproj",
+              "RelativeDocumentMoniker": "DeshAgro.Api\\DeshAgro.Api.csproj",
+              "ToolTip": "D:\\23-12-26\\DeshAgro-Api-net10-fixed\\DeshAgro.Api\\DeshAgro.Api.csproj",
+              "RelativeToolTip": "DeshAgro.Api\\DeshAgro.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-23T06:07:47.791Z",
+              "EditorCaption": "",
+              "OwnerCaption": "DeshAgro.Api"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
